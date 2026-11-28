@@ -266,3 +266,22 @@ section.block { padding: 72px 0; }
   html { scroll-behavior: auto; }
   .btn { transition: none; }
 }
+
+/* ---------- delete account ---------- */
+.delete-form {
+  display: grid; gap: 10px; margin: 16px 0 24px; padding: 24px;
+  background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-xl);
+}
+.delete-form label { font-weight: 600; font-size: 15px; }
+.delete-form .opt { font-weight: 400; color: var(--muted); }
+.delete-form input[type="tel"], .delete-form input[type="text"] {
+  font: inherit; padding: 12px 14px; border-radius: 12px;
+  border: 1px solid var(--line); background: var(--card); color: var(--ink);
+}
+.delete-form input:focus-visible { outline: 2px solid var(--red); outline-offset: 1px; }
+.delete-form .btn { justify-self: start; margin-top: 6px; cursor: pointer; font: inherit; font-weight: 600; }
+.delete-form .btn:disabled { opacity: .6; cursor: progress; }
+.delete-form .hp { position: absolute; left: -9999px; height: 0; overflow: hidden; }
+.form-status { margin: 4px 0 0; min-height: 1.4em; font-size: 15px; }
+.form-status.ok { color: #2d5a2d; }
+.form-status.err { color: var(--red); }
