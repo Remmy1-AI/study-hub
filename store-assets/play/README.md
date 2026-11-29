@@ -9,7 +9,7 @@
 ## Screenshots
 
 Captured from the production web export of `docket-app` (same React Native code as Android) in
-headless Chrome at 360x640 @3x, signed out. The live catalogue currently has 17 programmes and
+headless Chrome (Android Pixel user agent, 360x640 @3x), signed out; full-screen captures with no device frame, mockup or added text. The live catalogue currently has 17 programmes and
 **no courses or materials**, so Home and Downloads are mostly empty states and are not included.
 Re-capture Home, a course and a resource once real materials are uploaded.
 
